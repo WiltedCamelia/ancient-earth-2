@@ -1148,3 +1148,13 @@ textarea:focus-visible {
         font-size: 0.62rem;
     }
 }
+
+.specimen-image {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 15px 0;
+}
